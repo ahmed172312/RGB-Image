@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RGB 3D Pixel Visualizer</title>
+    <style>
+        body { font-family: Arial, sans-serif; background: #222; color: #fff; text-align: center; }
+    #canvas3d { width: 900px; height: 600px; display: block; margin: 20px auto; background: #111; }
+        #imageInput { margin: 20px; }
+        #instructions { margin-top: 30px; color: #aaa; }
+    </style>
+</head>
+<body>
+    <h1>RGB 3D Pixel Visualizer</h1>
+    <input type="file" id="imageInput" accept="image/*">
+    <canvas id="canvas3d" width="900" height="600"></canvas>
+    <div id="instructions">
+        Upload an image to see its RGB pixels in 3D space.<br>
+        Each pixel is plotted by its (R,G,B) value.
+    </div>
+    <script src="main.js"></script>
+</body>
+</html>
